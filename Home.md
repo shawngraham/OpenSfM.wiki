@@ -1,0 +1,1 @@
+helpful [https://stackoverflow.com/questions/42742067/opensfm-setup-py-file-returning-error-after-building-via-docker](https://stackoverflow.com/questions/42742067/opensfm-setup-py-file-returning-error-after-building-via-docker)
